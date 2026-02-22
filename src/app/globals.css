@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background-light: #F7F5F0;
+  --background-dark: #1C1F1C;
+  --surface-light: #ffffff;
+  --surface-dark: #2A2E2A;
+  --text-main: #2C332C;
+  --text-muted: #6D7A6E;
+  --text-dark-main: #ffffff;
+  --text-dark-muted: #a8a29e;
+}
+
+[data-mantine-color-scheme='light'] body {
+  background-color: var(--background-light);
+  color: var(--text-main);
+}
+
+[data-mantine-color-scheme='dark'] body {
+  background-color: var(--background-dark);
+  color: var(--text-dark-main);
+}
+
+/* Material Icons Styling */
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}

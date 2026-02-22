@@ -1,0 +1,14 @@
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 5.5s
+  Running TypeScript ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/8) ...
+Error occurred prerendering page "/post". Read more: https://nextjs.org/docs/messages/prerender-error
+ReferenceError: Badge is not defined
+    at A (C:\Users\Francisco\Desktop\Proyectos personales\wanderlou\.next\server\chunks\ssr\src_app_post_page_471e91ea.js:22:362) {
+  digest: '2148449333'
+}
+Export encountered an error on /post/page: /post, exiting the build.
+⨯ Next.js build worker exited with code: 1 and signal: null

@@ -1,0 +1,66 @@
+.heroImageCard:hover {
+  transform: scale(1.02);
+}
+
+.organicShape {
+  border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+  transition: border-radius 0.5s ease;
+}
+
+.organicShape:hover {
+  border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%;
+}
+
+.woodBorder {
+  background: repeating-linear-gradient(45deg,
+      #8D6E63,
+      #8D6E63 10px,
+      #6D4C41 10px,
+      #6D4C41 20px);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.articleCard {
+  cursor: pointer;
+}
+
+.articleImage {
+  transition: transform 0.5s ease;
+  filter: sepia(0.15);
+}
+
+.articleCard:hover .articleImage {
+  transform: scale(1.1);
+}
+
+.articleTitle {
+  transition: color 0.2s ease;
+}
+
+.articleCard:hover .articleTitle {
+  color: var(--mantine-color-primary-5);
+}
+
+.heroBadge {
+  align-self: center;
+}
+
+@media (min-width: 992px) {
+  .heroBadge {
+    align-self: flex-start;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
