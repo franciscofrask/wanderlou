@@ -37,6 +37,7 @@ export function Header() {
                     {/* Desktop Nav */}
                     <Group gap="xl" visibleFrom="lg">
                         <Text component={Link} href="/" size="sm" fw={600} c="dimmed" style={{ textDecoration: 'none', transition: 'color 0.2s' }} _hover={{ color: 'primary.5' }}>Home</Text>
+                        <Text component={Link} href="/planner" size="sm" fw={600} c="primary.5" style={{ textDecoration: 'none', transition: 'color 0.2s', borderBottom: '2px solid var(--mantine-color-primary-5)' }}>Planner</Text>
                         <Text component={Link} href="/destinations" size="sm" fw={600} c="dimmed" style={{ textDecoration: 'none', transition: 'color 0.2s' }}>Destinations</Text>
                         <Text component={Link} href="/itineraries" size="sm" fw={600} c="dimmed" style={{ textDecoration: 'none', transition: 'color 0.2s' }}>Hiking Trails</Text>
                         <Text component={Link} href="#" size="sm" fw={600} c="dimmed" style={{ textDecoration: 'none', transition: 'color 0.2s' }}>Eco-Travel</Text>

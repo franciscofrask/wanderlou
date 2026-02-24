@@ -1,0 +1,50 @@
+.mapArea {
+    position: relative;
+    background-color: #E6E1D8;
+    background-image: radial-gradient(#d1cfc7 1px, transparent 1px);
+    background-size: 20px 20px;
+    overflow: hidden;
+}
+
+[data-mantine-color-scheme="dark"] .mapArea {
+    background-color: #2D2A26;
+    background-image: radial-gradient(#403d39 1px, transparent 1px);
+}
+
+.timelineContent {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+    margin-top: -12px;
+}
+
+[data-mantine-color-scheme="dark"] .timelineContent {
+    background: #3A3632;
+    border-color: #4A4641;
+}
+
+.mapMarker {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border: 2px solid var(--mantine-color-primary-5);
+    color: var(--mantine-color-primary-5);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.mapMarker:hover {
+    transform: scale(1.1);
+}
+
+[data-mantine-color-scheme="dark"] .mapMarker {
+    background-color: var(--mantine-color-dark-7);
+}
